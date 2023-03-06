@@ -1,0 +1,2 @@
+Per fer aquesta practica he unit els css de la primera practica i la de la pagina del memory en un. Això ha facilitat el moment de modificar l'estil dels menús perquè comparteixen elements i la forma a mostrar-se. Però la pagina de les cartes ha donat una mica de problemes ja que el que mostrava no era el mateix, i ho he solucionat creant classes úniques per aquesta pàgina. 
+La manera de mostrar en Grid permet una disposició més fàcil de programar, però genera problemes per intentar que sigui responsive, ja que les columnes i les files estan fins a ser punt predefinits
