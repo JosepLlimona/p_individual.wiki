@@ -1,0 +1,1 @@
+El joc del Memory ara comença amb el nombre de parells de cartes seleccionades a les opcions. Es mostra al entrar la partida i s'amaga depenent de la dificultat seleccionada. També penalitza més o menys depenent de la dificultat.
